@@ -120,4 +120,5 @@ See the [design](docs/DESIGN.md) for the PDF traceability checklist and billing 
 
 ## AI assistance
 
-OpenAI Codex read the supplied requirements, drafted the design for approval, generated the implementation, migrations, tests, and documentation, and ran the verification described in the handoff.
+Open AI was used
+
